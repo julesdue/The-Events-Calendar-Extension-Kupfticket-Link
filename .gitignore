@@ -1,0 +1,18 @@
+# Claude Code
+.claude/
+.mcp.json
+CLAUDE.local.md
+**/.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# WordPress / PHP
+*.log
+node_modules/
+vendor/
