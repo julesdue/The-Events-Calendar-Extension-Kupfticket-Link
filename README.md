@@ -11,6 +11,7 @@ A custom extension for [The Events Calendar](https://theeventscalendar.com/) plu
 
 ## Requirements
 - [The Events Calendar](https://theeventscalendar.com/) plugin, version 4.6 or later.
+- WordPress 5.0 or later, PHP 7.0 or later.
 
 ## Usage
 1. Edit an event and find the **Kupfticket Links** meta box.
